@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1777393444845,
+      "tag": "0000_great_songbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1777393585106,
+      "tag": "0001_talented_albert_cleary",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1777395394863,
+      "tag": "0002_premium_kylun",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1779858821594,
+      "tag": "0003_acoustic_wallflower",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1779862520706,
+      "tag": "0004_adorable_multiple_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1779876982379,
+      "tag": "0005_brief_galactus",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1779885217181,
+      "tag": "0006_watery_blindfold",
+      "breakpoints": true
+    }
+  ]
+}

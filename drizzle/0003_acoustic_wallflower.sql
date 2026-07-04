@@ -1,0 +1,2 @@
+ALTER TABLE `course_submissions` MODIFY COLUMN `status` enum('draft','pending','under_review','approved','rejected') NOT NULL DEFAULT 'draft';--> statement-breakpoint
+ALTER TABLE `course_submissions` ADD `currentStep` int DEFAULT 1 NOT NULL;
